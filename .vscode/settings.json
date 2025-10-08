@@ -1,0 +1,6 @@
+{
+    "terminal.integrated.env.windows": {
+        "PATH": "${env:PATH};e:\\zig\\zig"
+    }
+    
+}
